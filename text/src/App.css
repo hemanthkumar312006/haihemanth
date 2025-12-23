@@ -1,0 +1,239 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#ievg {
+  background-color: rgba(225, 175, 175, 1);
+  font-family: Comic Sans MS, cursive, sans-serif;
+}
+
+#imqan {
+  color: black;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  text-align: left;
+  position: relative;
+  left: 50px;
+}
+
+#ily8q {
+  padding: 10px;
+  text-align: right;
+  position: relative;
+  bottom: 200px;
+  font-family: Trebuchet MS, Helvetica, sans-serif;
+  color: rgba(165, 47, 47, 1);
+  font-size: 100px;
+}
+
+#i0izi {
+  padding: 10px;
+}
+
+#i0kvr {
+  font-weight: bolder;
+  color: rgba(255, 255, 255, 1);
+  font-family: "Google Sans", Arial, sans-serif;
+  font-size: 30px;
+  font-style: normal;
+  font-variant-ligatures: normal;
+  font-variant-caps: normal;
+  letter-spacing: normal;
+  orphans: 2;
+  text-align: center;
+  text-indent: 0px;
+  text-transform: none;
+  widows: 2;
+  word-spacing: 0px;
+  -webkit-text-stroke-width: 0px;
+  white-space: normal;
+  background-color: rgb(34, 36, 42);
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+  position: relative;
+  left: 350px;
+  bottom: 200px;
+}
+
+#i3zbx {
+  font-family: Brush Script MT, sans-serif;
+  font-weight: 700;
+}
+
+#i9iko {
+  color: black;
+  height: 237px;
+  position: relative;
+  bottom: 100px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  left: 50px;
+}
+
+#id46x {
+  color: black;
+  position: relative;
+  bottom: 100px;
+  left: 200px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  width: 257px;
+  height: 220px;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 6px;
+  padding-left: 0px;
+}
+
+#iyxg2 {
+  color: black;
+  height: 205px;
+  width: 267px;
+  position: relative;
+  left: 300px;
+  bottom: 120px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+#i4awy {
+  padding: 10px;
+  font-size: 25px;
+  text-align: left;
+  color: rgba(10, 4, 62, 1);
+  position: relative;
+  bottom: 180px;
+  left: 80px;
+}
+
+#in51o {
+  padding: 10px;
+  color: rgba(14, 5, 50, 1);
+  font-size: 25px;
+  position: relative;
+  bottom: 330px;
+  left: 500px;
+}
+
+#irj1t {
+  padding: 10px;
+  position: relative;
+  left: 850px;
+  font-size: 25px;
+  color: rgba(7, 6, 66, 1);
+  bottom: 50px;
+}
+
+#ij9qb {
+  font-size: 25px;
+  position: relative;
+  bottom: 130px;
+  left: 120px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  color: rgba(12, 9, 9, 1);
+  background-color: rgba(129, 212, 178, 1);
+  font-family: Arial Black, Gadget, sans-serif;
+}
+
+#ix6cl {
+  position: relative;
+  bottom: 280px;
+  left: 520px;
+  font-size: 25px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  background-color: rgba(125, 224, 189, 1);
+  font-family: Arial Black, Gadget, sans-serif;
+}
+
+#iws7c {
+  position: relative;
+  bottom: 280px;
+  left: 800px;
+  font-size: 25px;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  background-color: rgba(131, 219, 177, 1);
+  font-family: Arial Black, Gadget, sans-serif;
+}
+
+#iikvl {
+  position: relative;
+  bottom: 100px;
+  left: 250px;
+  font-size: 30px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  background-color: rgba(235, 102, 0, 1);
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+#ibp45 {
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  bottom: 80px;
+  font-size: 20px;
+}
+
+#ihf1v {
+  position: relative;
+  left: 20px;
+  font-weight: 700;
+}
